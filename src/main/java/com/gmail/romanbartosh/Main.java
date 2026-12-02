@@ -6,6 +6,7 @@ public class Main {
         for (int i = 1; i <= 10; i++) {
             System.out.println("i = " + i);
         }
-        System.out.println("Hello Roman!!!gdklfhg;ldkfggit");
+        System.out.println("Hello Roman!!!");
+        System.out.println("this is Sparta");
     }
 }
