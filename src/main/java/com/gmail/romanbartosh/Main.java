@@ -9,9 +9,9 @@ public class Main {
             System.out.println("This is no sparta");
             System.out.println("fix that");
         }
-        System.out.println("Hello Roman!!!");
-        System.out.println("this is Sparta");
-        System.out.println("this is Sparta");
-        System.out.println("this is Sparta");
+        System.out.println("Hello Roman!!!SSSSS");
+        System.out.println("this is SpartaSS");
+        System.out.println("this is SpartaSSS");
+        System.out.println("this is SpartaSSSSSS");
     }
 }
