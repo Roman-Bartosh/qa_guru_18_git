@@ -13,5 +13,13 @@ public class Main {
         System.out.println("this is Sparta");
         System.out.println("this is Sparta");
         System.out.println("this is Sparta");
+        System.out.println("this is Sparta");
+        System.out.println("this is Sparta");
+        System.out.println("this is Sparta");
+        System.out.println("this is Sparta");
+        System.out.println("this is Sparta");
+        System.out.println("this is Sparta");
+        System.out.println("this is Sparta");
+        System.out.println("this is Sparta");
     }
 }
