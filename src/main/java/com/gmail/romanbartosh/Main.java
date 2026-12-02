@@ -9,5 +9,7 @@ public class Main {
         }
         System.out.println("Hello Roman!!!");
         System.out.println("this is Sparta");
+        System.out.println("this is Sparta");
+        System.out.println("this is Sparta");
     }
 }
